@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahil Deol · Data & AI Engineer</title>
+<meta name="description" content="Sahil Deol, Data & AI Engineer. I build data platforms and AI tools that actually ship: DataDojo, ORBIT, Migration Studio and more.">
+<meta property="og:title" content="Sahil Deol · Data & AI Engineer">
+<meta property="og:description" content="Data platforms and AI tools that actually ship.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home" aria-label="Sahil Deol, home">
+    <span class="brand-name">sahil<i class="dot"></i></span>
+    <span class="brand-role">Data &amp; AI Engineer</span>
+  </a>
+  <nav class="pills" aria-label="Sections">
+    <a href="#home" data-sec="home">Home</a><a href="#projects" data-sec="projects">Projects</a><a href="#numbers" data-sec="numbers">Numbers</a><a href="#contact" data-sec="contact">Contact</a>
+  </nav>
+  <button class="toggle" id="theme" type="button" aria-label="Switch light or dark mode"><span class="toggle-label">Dark mode</span><span class="switch"><span class="knob"></span></span></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="sheet hero" id="home">
+    <div class="hero-text">
+      <p class="kicker">Data &amp; AI Engineer · Builder</p>
+      <h1 class="hi"><span class="w">Hi,</span> <span class="w">I’m</span><br><span class="w">Sahil</span> <span class="w">Deol<span class="period"><i class="dot drop"></i></span></span></h1>
+      <p class="lede">I build data platforms and AI tools that actually ship: practice apps used for interviews, trace studios for AI agents, and pipelines that fix themselves.</p>
+      <div class="cta">
+        <a class="btn ink" href="#projects"><i class="dot"></i>See my projects</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sahildeol1998" target="_blank" rel="noreferrer">Message me on LinkedIn</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/sahildeol1998" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a href="https://github.com/deolsahil" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+        <a href="mailto:sahildeol222@gmail.com" class="mail" aria-label="Email sahildeol222@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4.5 6.5 12 12l7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      </div>
+    </div>
+    <div class="portrait" aria-hidden="true"><canvas id="halftone"></canvas></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="sheet" id="projects">
+    <div class="sec-head">
+      <div><p class="num"><b>01</b> // projects</p><h2>Things I’ve built</h2><p class="sub">Each one runs today. Open the code, or try it.</p></div>
+      <a class="pill-link" href="https://github.com/deolsahil" target="_blank" rel="noreferrer">All on GitHub <span>→</span></a>
+    </div>
+
+    <article class="proj reveal">
+      <div class="cover light c-dojo"><span class="word">datad<i class="dot"></i>jo</span><span class="cap">learning platform</span></div>
+      <div class="info">
+        <p class="meta">01 — Interview practice</p>
+        <h3>DataDojo</h3>
+        <p>Data &amp; AI interview practice that runs your answers on real engines: 260+ SQL, Python, PySpark and ML problems on DuckDB, SQLite, PostgreSQL, Spark SQL and SQL Server. AI coaches, execution maps, a live error-checking editor and spoken mock interviews. Desktop app for Mac, Windows and Linux.</p>
+        <ul class="tags"><li>Python</li><li>DuckDB</li><li>PySpark</li><li>SQL Server</li><li>LLMs</li><li>Monaco</li></ul>
+        <div class="links"><a href="https://datadojo-site.vercel.app" target="_blank" rel="noreferrer">Try it ↗</a><a href="https://github.com/deolsahil/datadojo" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <div class="cover dark c-orbit"><span class="word">orbit</span><span class="ring"><i class="dot"></i></span><span class="cap">AI observability</span></div>
+      <div class="info">
+        <p class="meta">02 — Trace studio</p>
+        <h3>ORBIT</h3>
+        <p>A local trace studio for AI apps. It takes standard OpenTelemetry traces and replays each request (retrieval, reranking, tool calls and model calls) as an ordered story with real timings, tokens and cost, and only shows steps that were actually recorded.</p>
+        <ul class="tags"><li>FastAPI</li><li>OpenTelemetry</li><li>SQLite</li><li>Playwright</li></ul>
+        <div class="links"><a href="https://github.com/deolsahil/orbit" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <div class="cover light c-migrate"><span class="word">m<span class="i">ı<i class="dot"></i></span>grate</span><span class="code"><s>TOP 5</s> → LIMIT 5</span><span class="cap">SQL dialects</span></div>
+      <div class="info">
+        <p class="meta">03 — Migration workbench</p>
+        <h3>Migration Studio</h3>
+        <p>A local-first workbench for moving SQL between dialects: T-SQL, Postgres, BigQuery, Snowflake, Databricks and more. It scores each file’s complexity, orders files by dependency, converts them with SQLGlot or an LLM, and checks the result on a real target database before applying it.</p>
+        <ul class="tags"><li>FastAPI</li><li>SQLGlot</li><li>PostgreSQL</li><li>BigQuery</li><li>LLMs</li></ul>
+        <div class="links"><a href="https://github.com/deolsahil/migration-studio" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <div class="cover dark c-heal"><span class="word">he<i class="dot pulse"></i>l</span><span class="cap">self-healing ETL</span></div>
+      <div class="info">
+        <p class="meta">04 — Data reliability</p>
+        <h3>Self-Healing Data Plane</h3>
+        <p>Catches failures in Python ETL pipelines, sorts them into schema drift, bad data, timeouts or permissions, and fixes what’s safe on its own: retry, add the column, quarantine the bad rows. Everything else waits in a human approval queue, behind fixed guardrails an LLM can’t override.</p>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>pandas</li><li>LLMs</li></ul>
+        <div class="links"><a href="https://github.com/deolsahil/self-healing-data-plane" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal" id="proj-rag">
+      <div class="cover light c-rag"><span class="word">ask<span class="q">?<i class="dot"></i></span></span><span class="cite">[1] page 4</span><span class="cap">document Q&amp;A</span></div>
+      <div class="info">
+        <p class="meta">05 — Retrieval</p>
+        <h3>RAG Assistant</h3>
+        <p>Upload PDFs or notes and ask questions; answers come back with page-level citations. An agent decides when to search, blending vector search and BM25 keyword search with Reciprocal Rank Fusion, and falls back to the web when your documents don’t know.</p>
+        <ul class="tags"><li>LangChain</li><li>ChromaDB</li><li>BM25</li><li>FastAPI</li></ul>
+        <div class="links"><a href="https://github.com/deolsahil/rag-knowledge-assistant" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <div class="cover dark c-sync"><svg class="git" viewBox="0 0 300 120" aria-hidden="true"><path class="ln" d="M20 80 H280"/><path class="ln br" d="M120 80 C150 80 150 34 180 34 H250"/><circle class="c" cx="60" cy="80" r="7"/><circle class="c" cx="120" cy="80" r="7"/><circle class="c" cx="200" cy="80" r="7"/><circle class="c" cx="210" cy="34" r="7"/><circle class="c red" cx="250" cy="34" r="8"/></svg><span class="cap">git automation</span></div>
+      <div class="info">
+        <p class="meta">06 — Developer tool</p>
+        <h3>GitSync</h3>
+        <p>A small macOS utility with a local dashboard that keeps feature branches current by rebasing them onto their base branch every weekday. Safe by design: it skips dirty repos, aborts conflicting rebases cleanly, never pushes, and keeps a history of every run.</p>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>launchd</li></ul>
+        <div class="links"><a href="https://github.com/deolsahil/gitsync" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="sheet numbers" id="numbers">
+    <canvas id="grid" aria-hidden="true"></canvas>
+    <div class="count-box">
+      <p class="num light-num"><b>02</b> // numbers</p>
+      <div class="big"><span id="count">4</span></div>
+      <p class="big-label" id="count-label">problems in DataDojo</p>
+    </div>
+    <ul class="facts reveal">
+      <li><b>6</b><span>projects shipped</span></li>
+      <li><b>5</b><span>real SQL engines</span></li>
+      <li><b>190+</b><span>automated tests passing</span></li>
+    </ul>
+    <p class="next reveal">Six projects shipped. <span>The next one could be yours<i class="dot"></i></span></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sheet" id="contact">
+    <div class="sec-head"><div><p class="num"><b>03</b> // contact</p><h2>Let’s talk</h2><p class="sub">No contact form. Message me on LinkedIn or write to <a class="mail-link" href="mailto:sahildeol222@gmail.com">sahildeol222@gmail.com</a>.</p></div></div>
+    <div class="talk">
+      <div class="card reveal"><p class="meta">Projects &amp; ideas</p><h3>Have a data or AI problem?</h3><p>A pipeline that keeps breaking, a migration nobody wants to start, an AI feature that needs to be trustworthy. I like those.</p><a class="btn ink" href="https://www.linkedin.com/in/sahildeol1998" target="_blank" rel="noreferrer"><i class="dot"></i>Message me on LinkedIn</a></div>
+      <div class="card reveal"><p class="meta">Hiring</p><h3>Building a data or AI team?</h3><p>I build end to end: ingestion, warehouses, Spark, and the LLM tooling on top. Happy to walk you through any project here.</p><a class="btn ghost mail-btn" href="mailto:sahildeol222@gmail.com">Email me</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><span>© <span id="yr">2026</span> Sahil Deol</span><span class="faint">Data &amp; AI Engineer · Based in India</span></footer>
+
+<nav class="dock" aria-label="Quick links">
+  <a href="#home" data-sec="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></a>
+  <a href="#projects" data-sec="projects" aria-label="Projects"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a>
+  <a href="#numbers" data-sec="numbers" aria-label="Numbers"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="18" cy="18" r="2" class="red"/></svg></a>
+  <a href="#contact" data-sec="contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
+  <span class="sep"></span>
+  <a href="https://github.com/deolsahil" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+  <a href="https://www.linkedin.com/in/sahildeol1998" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+  <a href="mailto:sahildeol222@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4.5 6.5 12 12l7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+</nav>
+
+<script src="main.js?v=2"></script>
+</body>
+</html>
