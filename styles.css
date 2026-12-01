@@ -181,3 +181,6 @@ main { max-width: 1180px; margin: 0 auto; padding: 8px 24px 120px; display: grid
 
 [hidden] { display: none !important }
 .mail-link { color: var(--ink); border-bottom: 1px solid var(--line2) } .mail-link:hover { color: var(--red); border-color: var(--red) }
+.toggle { margin-left: auto }
+.pills + .toggle { margin-left: 0 }
+@media (max-width: 960px) { .pills + .toggle { margin-left: auto } }
