@@ -184,3 +184,21 @@ main { max-width: 1180px; margin: 0 auto; padding: 8px 24px 120px; display: grid
 .toggle { margin-left: auto }
 .pills + .toggle { margin-left: 0 }
 @media (max-width: 960px) { .pills + .toggle { margin-left: auto } }
+
+/* the road keeps going: closes the projects list */
+.road { padding: 56px 8px 10px }
+.road-line { font-size: clamp(30px, 4.4vw, 54px); letter-spacing: -.04em; line-height: 1.05; margin: 0 0 12px }
+.road-line span { display: inline-block; opacity: .12; filter: blur(6px); transition: opacity .5s, filter .5s }
+.road.seen .road-line span { opacity: 1; filter: none }
+.road-line .red { color: var(--red) }
+.track { position: relative; height: 40px; margin-top: 34px; display: flex; align-items: center; overflow: hidden;
+  -webkit-mask: linear-gradient(90deg, #000 70%, transparent); mask: linear-gradient(90deg, #000 70%, transparent) }
+.track::before { content: ""; position: absolute; left: 0; width: 40%; height: 2px; background: var(--ink) }
+.track .done { position: relative; flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--ink); margin-right: calc(40% / 6 - 12px) }
+.track .me { position: relative; z-index: 1; flex: none; width: 18px; height: 18px; border-radius: 50%; background: var(--red); animation: ping 1.8s infinite }
+@keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(252,56,30,.5) } 70%, 100% { box-shadow: 0 0 0 14px rgba(252,56,30,0) } }
+.track .ahead { flex: 1; height: 12px; background: radial-gradient(circle, var(--faint) 3px, transparent 3.5px) 0 50% / 34px 12px repeat-x; animation: flow 1.4s linear infinite }
+@keyframes flow { to { background-position: -34px 50% } }
+.track-cap { display: flex; justify-content: space-between; max-width: 70%; margin-top: 8px; font: 500 11px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--dim) }
+@media (max-width: 760px) { .track-cap { max-width: none } }
+@media (prefers-reduced-motion: reduce) { .track .me, .track .ahead { animation: none } .road-line span { opacity: 1; filter: none; transition: none } }

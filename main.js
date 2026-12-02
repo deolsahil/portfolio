@@ -103,3 +103,4 @@ const portrait = (() => {
   new IntersectionObserver(es => es[0].isIntersecting && run(), { threshold: .35 }).observe(sec);
   addEventListener('resize', () => started && draw(stages.length - 1));
 })();
+$$('.road-line span').forEach((s, i) => s.style.transitionDelay = i * .12 + 's');
