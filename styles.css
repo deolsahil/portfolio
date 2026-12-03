@@ -202,3 +202,4 @@ main { max-width: 1180px; margin: 0 auto; padding: 8px 24px 120px; display: grid
 .track-cap { display: flex; justify-content: space-between; max-width: 70%; margin-top: 8px; font: 500 11px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--dim) }
 @media (max-width: 760px) { .track-cap { max-width: none } }
 @media (prefers-reduced-motion: reduce) { .track .me, .track .ahead { animation: none } .road-line span { opacity: 1; filter: none; transition: none } }
+@media (max-width: 420px) { .dock { gap: 2px; padding: 6px } .dock a { width: 36px; height: 36px } .dock .sep { margin: 0 2px } }
